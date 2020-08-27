@@ -6,8 +6,8 @@ Please read [[Special tests usage]] for information about about:
 * The problem with this test and the wrap-up function solution.
 
 ## Wrap function
-For this exercise, wrap your main code in a function named **`ex_7_2_6`**  
- Like this:
+For this exercise, wrap your main code in a function named: **`ex_7_2_6`**  
+It should be something like this:
 ```python
 def ex_7_2_6():
     """Documentation for function"""
