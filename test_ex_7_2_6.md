@@ -1,60 +1,27 @@
 In this exercise you are asked to implement a program that gets a shopping **list** from the user, and let him apply 8 deferment actions on it. After each action is done, user can do another action on the list (unless he chose to exit).
 
-### The problem
-1. As you are not asked to implement a function, but a program, it can not be tested like other exercises.
-1. The "print actions" can be implemented in deferment ways. Action 1 for example, print items list, can be done by: printing each item on a new line ("item1\nitem2\nitem3\n"), or on a comma separated line with spaces after each comma ("item1, item2, item3"), or with semicolon and without spaces ("item1;item2;item3") and many more options.  
-It is almost impossible to test it automatically if we do not know exactly what is the expected output.
+## Read this first
+Please read [[Special tests usage]] for information about about:
+* How to identify and enable this test.
+* The problem with this test and the wrap-up function solution.
 
-### The solution
-1. Wrap your main code in a function named `ex_7_2_6`  
-Say you now have your program like this:  
-```python
-items_string = input('What do you want be to buy? ')`
-shopping_list = ...  # make a list from string
-while condition:
-    action = input('Specify action [1-9]: ')
-    ...
-```
-You need to inset it all to a function with the expected name . Like this:
+## Wrap function
+For this exercise, wrap your main code in a function named **`ex_7_2_6`**  
+ Like this:
 ```python
 def ex_7_2_6():
     """Documentation for function"""
-    items_string = input('What do you want be to buy? ')
-    shopping_list = ...  # make a list from string
-    while condition:
-        action = input('Specify action [1-9]: ')
-        ...
+    ...  # your code here
 ```
+[[More information here|Special-tests-usage#for-the-first-problem-no-exact-function]].
 
-If your code already has functions, it may look something like this:
-```python
-def get_shopping_list():
-    items_string = input('What do you want be to buy? ')
-    shopping_list = ...  # make a list from string
-    return shopping_list
-
-def shopping_list_action(action_num):
-    ...  # handle action
-
-def action_loop():
-    ... # handle main loop
-
-def main():
-    items_list = get_shopping_list()
-    action_loop()
-```
-You'll need to copy all these function into **`self.py`** file, but change `main` function name  to `ex_7_2_6`, like this:
-```python
-def get_shopping_list():
-    ...
-
-def shopping_list_action(action_num):
-    ...
-
-def action_loop():
-    ...
-
-def ex_7_2_6():
-    items_list = get_shopping_list()
-    action_loop()
-```
+## Specific output/implementation
+As some list actions can be implemented in deferment ways, here are "the agreed" and specific implementation for each action:
+1. _Print list_ - items are comma delimited with no spaces. Example: "Milk,Cottage,Tomatoes".
+2. _Print number of items in list_ - print just an integer (with no words before/after it). Example: "3".
+3. _Is given item in list?_ - print the string 'True' or the string 'False' accordingly.
+4. _How many times a given item is in list?_ - print just an integer (with no words before/after it). Example: "1".
+5. _Delete given item from list_ - **nothing** should be printed, just remove given item from list (if in list). If there is more than one such item, remove only once.
+6. _Add given item to list_ - **nothing** should be printed, just add given item from list.
+7. _Print all illegal items_ - print comma delimited items with no spaces. Example: "7UP,GU".
+8. _Remove duplicates_ - **nothing** should be printed, just remove duplicate items from list. Example: ['Milk', 'Cottage', 'Milk'] will become: ['Milk', 'Cottage'].
