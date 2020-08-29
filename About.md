@@ -1,4 +1,4 @@
-[Campus-IL's **self.py** course](https://campus.gov.il/course/course-v1-cs-gov_cs_selfpy101/) is a free Python beginners massive open online course.
+[Campus-IL's **self.py** course](https://campus.gov.il/course/course-v1-cs-gov_cs_selfpy101/) is a Hebrew free Python beginners massive open online course.
 
 It has 10 units with a lot of exercises, many of them are Python code writing tasks. Except for the last exercise, the code writing exercises are not checked by anybody or anything. The students, especially as this is a beginners course, don't know if their code fulfilled the exercise requirements. They have no feedback, and might think they did OK even if they have bugs and/or did not implement what they should have.
 
