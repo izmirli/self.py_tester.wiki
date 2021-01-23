@@ -1,5 +1,7 @@
 Welcome to the _**self.py_tester**_ wiki!
 
+[וידאו הסבר בעברית](https://youtu.be/pzhG9yFcaGg)
+
 * [[About]]
 * [[Usage]]
     * [[Special tests usage]]
