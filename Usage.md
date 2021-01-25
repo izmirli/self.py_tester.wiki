@@ -4,7 +4,7 @@ The student should:
 1. In the folder test_self.py is in, create a new file by the name: **`self.py`**
 1. Add the functions you were asked to implement (one or more) to **self.py** file (exact function names mast be used).
 1. In the command prompt (not Python interpreter/console) run this command:
-   * For all tests: `python test_self.py -v`
+   * For all tests: `python test_self.py`
    * For a single test: `python test_self.py -v SelfPyTestCase.test_ex_x_y_z` (x, y, z for exercise x.y.z)
 
 ## Example
