@@ -1,6 +1,6 @@
 Welcome to the _**self.py_tester**_ wiki!
 
-[וידאו הסבר בעברית](https://youtu.be/pzhG9yFcaGg)
+[וידאו הסבר בעברית](https://youtu.be/9SKrh55OcT8)
 
 * [[About]]
 * [[Usage]]
